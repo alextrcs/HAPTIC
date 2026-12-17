@@ -1,1 +1,25 @@
-{"apps":[{"beta":false,"bundleIdentifier":"com.alexandru.haptic.fidget20261209","developerName":"ALEX01","downloadURL":"https://github.com/alextrcs/HAPTIC/releases/download/v1.0/HAPTIC.ipa","iconURL":"https://github.com/alextrcs/HAPTIC/blob/main/FOkXp7qlFk_dp0YdlYe6aHGrZTVfjNf8aOdZhxEQcFutZFZ0IIE4I97Mra9lgb3c-02ZTNAmQOxbSnFCQQuSM_NRNheUL1Pffz5Th-fwWQ8xfKEDcorFZNb1vwVD4yKMcxocYFUFRbdwmGSMsqmjWc3cAGIW0FpKwi-_IpdMcSmD4_z_UUahb-RP92uM4Up-.jpeg?raw=true","localizedDescription":"Create and play custom haptic patterns on your iPhone.","name":"HAPTIC","screenshotURLs":[""],"size":283394,"subtitle":"Custom Haptic Patterns","tintColor":"#180884","version":"1.0","versionDate":"2026-12-17T15:40:00Z","versionDescription":"Initial release of HAPTIC 1.0."}],"identifier":"com.example.source","name":"HAPTIC","news":[],"userInfo":{}}
+
+{
+  "apps": [
+    {
+      "beta": false,
+      "bundleIdentifier": "com.alexandru.haptic.fidget20261209",
+      "developerName": "ALEX01",
+      "downloadURL": "https://github.com/alextrcs/HAPTIC/releases/download/v1.0/HAPTIC.ipa",
+      "iconURL": "https://github.com/alextrcs/HAPTIC/blob/main/FOkXp7qlFk_dp0YdlYe6aHGrZTVfjNf8aOdZhxEQcFutZFZ0IIE4I97Mra9lgb3c-02ZTNAmQOxbSnFCQQuSM_NRNheUL1Pffz5Th-fwWQ8xfKEDcorFZNb1vwVD4yKMcxocYFUFRbdwmGSMsqmjWc3cAGIW0FpKwi-_IpdMcSmD4_z_UUahb-RP92uM4Up-.jpeg?raw=true",
+      "localizedDescription": "Create and play custom haptic patterns on your iPhone.",
+      "name": "HAPTIC",
+      "screenshotURLs": [],
+      "size": 283394,
+      "subtitle": "Custom Haptic Patterns",
+      "tintColor": "#180884",
+      "version": "1.0",
+      "versionDate": "2026-12-17T15:40:00Z",
+      "versionDescription": "Initial release of HAPTIC 1.0."
+    }
+  ],
+  "identifier": "com.example.source",
+  "name": "HAPTIC",
+  "news": [],
+  "userInfo": {}
+}
